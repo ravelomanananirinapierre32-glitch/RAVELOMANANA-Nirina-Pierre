@@ -1,0 +1,5 @@
+{
+  "name": "Splity Card",
+  "description": "A playable prototype of the Splity Card game, a domino-inspired card game where each domino is split into two color-coded cards.",
+  "requestFramePermissions": []
+}
